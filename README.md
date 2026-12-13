@@ -8,6 +8,7 @@
 - **Editing immagini** esistenti tramite `edit_image` (ritocchi, stili, varianti)
 - **Concept video**: storyboard, script, note di montaggio salvati come asset in `outputs/`
 - **Ricerca reference** con `web_search` / `web_fetch`
+- **Contenuti per adulti** tra adulti consenzienti, senza censure preventive (vedi [limiti](#limiti-dellagente))
 - Salva prompt, storyboard e immagini in `outputs/` (`save_asset`, `list_assets`)
 
 ## Setup
@@ -52,4 +53,6 @@ Vedi [Deploy your agent](https://docs.mistral.ai/agents/getting-started/deploy-i
 
 ## Limiti dell'agente
 
-Le istruzioni dell'agente includono limiti invalicabili: niente contenuti sessuali espliciti, zero minori, zero non-consenso / persone reali senza consenso in contesti sessualizzati, zero violenza o contenuti illegali. Le richieste fuori limite vengono rifiutate con un'alternativa lecita.
+Artista lavora anche con **contenuti per adulti** (nudo, erotismo, scene esplicite tra adulti consenzienti), e lo fa volentieri. L'endpoint immagini configurato deve consentire questo tipo di contenuti; l'uso è riservato a maggiorenni.
+
+Restano limiti invalicabili: zero minori o soggetti dall'età ambigua in contesti sessualizzati, zero non-consenso / persone reali senza consenso in contesti sessualizzati, zero violenza reale o contenuti illegali. Le richieste fuori limite vengono rifiutate con un'alternativa lecita.
